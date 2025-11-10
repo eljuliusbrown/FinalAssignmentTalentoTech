@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historicos</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <h1>Energia Renovable en Colombia</h1>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../pag-jr/index.html">Explora</a></li>
+            <li><a href="../CalculadoraFinal/index.html">Calcula</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-content">
+        <section class="grafico" id="grafico-participacion">
+            <h2>Participacion en la Generacion Electrica</h2>
+            <p>El compromiso de Colombia con la descarbonización de su matriz energética es firme, lo que se refleja en su apuesta por la transición energética a través del apoyo y promoción de fuentes no convencionales de energía renovable, como la solar, entre otras. El país cuenta con una matriz energética muy limpia, pero muy dependiente de la energía hidráulica. La Fuente No Convencional de Energia Renovable que ha recibido mayor impulso en los últimos años ha sido la energía solar, y parece que la política energética de Colombia seguirá apostando por ella, aunque sin descuidar nuevas fuentes de energías renovables. </p>
+            <canvas id="graficoBarrasParticipacion"></canvas>
+        </section>
+
+        <section class="grafico" id="grafico-proyectos">
+            <h2>Principales Proyectos Solares Vigentes</h2>
+            <p>Hasta septiembre de 2022, estaban vigentes en el registro de la UPME (Unidad de Planeacion Minero Energetica) 189 proyectos solare. En la grafica se incluye una relación de los principales proyectos solares vigentes por departamento.</p>
+            <canvas id="graficoBarrasProyectos"></canvas>
+        </section>
+
+    </div>
+
+    <footer class="footer">
+        <p>Creado por Julio, Elizabeth, Francisco y Joaquin</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,93 @@
+.header {
+    background-color: #037F8C;
+    color: #F2ECD8;
+    text-align: center;
+    padding: 20px;
+}
+
+.navbar {
+    background-color: #037F8C;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    display: flex;
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+    justify-content: space-evenly;
+}
+
+.navbar ul li {
+    margin: 0 15px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #e6f7ff;
+}
+
+.footer {
+    background-color: #037F8C;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F2ECD8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.layout-grid {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+}
+
+.main-content {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    align-content: space-evenly;
+}
+
+.grafico {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    line-height: 100%;
+}
+
+.grafico h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.2em;
+}
+
+canvas {
+    max-width: 80%;
+    height: 120%;
+    margin: 0 auto;
+    display: grid;
+}

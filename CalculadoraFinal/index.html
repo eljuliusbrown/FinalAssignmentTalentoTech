@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Ahorro con Paneles Solares</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
+    <link href="<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <header class="header">
+        <h1>Calculadora de Ahorro con Paneles Solares</h1>
+    </header>
+    <nav class="navbar">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../pag-jr/index.html">Explora</a></li>
+            <li><a href="../Historicos/historicos.html">Informate</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <form id="solarForm">
+            <!-- Selección de Barrio -->
+            <div class="form-group">
+                <label for="Estrato">Seleccione su Estrato en Medellín:</label>
+                <input type="number" id="Estrato" min="1" max="6" placeholder="Ingrese su Estrato">   
+                </select>
+            </div>
+
+            <!-- Consumo Energético -->
+            <div class="form-group">
+                <label for="consumo">Consumo energético mensual (kWh):</label>
+                <input type="number" id="consumo" min="0" placeholder="Ingrese su consumo en kWh" required>
+            </div>
+
+            <!-- Costo Mensual -->
+            <div class="result" id="costoMensual" style="display: none;">
+                <strong>Costo mensual:</strong> <span id="costoValue"></span> COP
+            </div>
+
+            <!-- Superficie Disponible -->
+            <div class="form-group">
+                <label for="superficie">Superficie disponible para paneles solares (m²):</label>
+                <input type="number" id="superficie" min="0" placeholder="Ingrese la superficie en m²" required>
+            </div>
+
+            <!-- Resultados -->
+            <div class="result" id="resultados" style="display: none;">
+                <p><strong>Número de paneles necesarios:</strong> <span id="numPaneles"></span></p>
+                <p><strong>Inversión total:</strong> <span id="inversionTotal"></span> COP</p>
+                <p><strong>Ahorro mensual:</strong> <span id="ahorroMensual"></span> COP</p>
+                <p><strong>Tiempo para recuperar la inversión:</strong> <span id="tiempoRecuperacion"></span> meses</p>
+            </div>
+
+            <!-- Botón de Cálculo -->
+            <button type="submit">Calcular Ahorro</button>
+        </form>
+    </div>
+    <footer class="footer">
+        <p>Creado por Julio, Elizabeth, Francisco y Joaquin</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
